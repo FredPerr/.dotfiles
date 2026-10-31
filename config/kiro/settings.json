@@ -142,5 +142,6 @@
   "kiroAgent.workflows.enabled": false,
   "workbench.editorAssociations": {
     "*.md": "vscode.markdown.preview.editor"
-  }
+  },
+  "kiroAgent.memory": "useAndLearn"
 }
