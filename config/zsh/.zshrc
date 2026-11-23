@@ -70,3 +70,6 @@ add-zsh-hook chpwd set_tmux_title
 set_tmux_title
 
 autoload -Uz create-workspace remove-workspace open-workspace sync-kiro-permissions
+
+# Added by Kiro CLI
+case ":$PATH:" in *":$HOME/.local/bin:"*) ;; *) export PATH="${PATH:+$PATH:}$HOME/.local/bin" ;; esac
