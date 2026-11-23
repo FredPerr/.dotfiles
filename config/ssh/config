@@ -13,12 +13,10 @@ Host gitlab.com
     HostName gitlab.com
     User git
 
-# Gnitic server
-Host matagami
-    Hostname 137.184.164.88
-    Port 22
-    User root
-    ForwardAgent yes
+# Bitbucket (Unicorne)
+Host bitbucket.org ssh.bitbucket.org
+    HostName ssh.bitbucket.org
+    User git
 
 # For every host, the SSH key is stored in 1Password
 Host *
