@@ -133,7 +133,11 @@
   "chat.editing.confirmEditRequestRemoval": false,
   "github.copilot.nextEditSuggestions.enabled": true,
   "mdb.mcp.server": "prompt",
-  "chat.tools.terminal.autoApprove": {},
+  "chat.tools.terminal.autoApprove": {
+    "code": true,
+    "printf": true,
+    "true": true
+  },
   "chat.implicitContext.enabled": {
     "panel": "always"
   },
@@ -147,6 +151,14 @@
   "chat.tools.terminal.terminalProfile.osx": {
     "path": "zsh"
   },
+  // Kiro for VS Code reads shared global configuration from ~/.kiro.
+  "kiroExtension.configureMCP": "Enabled",
+  "kiroExtension.enableTabAutocomplete": false,
+  "kiroExtension.memory": "useAndLearn",
+  "kiroExtension.notifications.agent.success": true,
+  "kiroExtension.workflows.enabled": false,
+  "kiroExtension.trust.defaultPattern": "base",
+  "kiroExtension.trust.defaultScope": "user",
   "chat.instructionsFilesLocations": {
     ".github/instructions": true
   },
@@ -303,9 +315,6 @@
   ],
   // Makefile
   "makefile.configureOnOpen": true,
-  // GitLens
-  "gitlens.ai.model": "vscode",
-  "gitlens.ai.vscode.model": "copilot:gpt-4.1",
   "chat.commandCenter.enabled": false,
   "chat.viewSessions.orientation": "stacked",
   "[toml]": {
@@ -390,4 +399,5 @@
     "**/.forgejo/workflows/*.yml",
     "**/.forgejo/workflows/*.yaml"
   ],
+  "vsicons.dontShowNewVersionMessage": true,
 }

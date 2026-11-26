@@ -70,6 +70,8 @@ symlink "$CONFIG_DIR/vscode/keybindings.json" "$VSCODE_DEST_DIR/keybindings.json
 KIRO_DEST_DIR="$HOME/Library/Application Support/Kiro/User"
 symlink "$CONFIG_DIR/kiro/settings.json" "$KIRO_DEST_DIR/settings.json"
 symlink "$CONFIG_DIR/kiro/keybindings.json" "$KIRO_DEST_DIR/keybindings.json"
+# Kiro IDE, Kiro CLI, and Kiro for VS Code share these global configuration
+# directories through ~/.kiro. Do not duplicate them under VS Code's User dir.
 symlink "$CONFIG_DIR/kiro/steering" "$HOME/.kiro/steering"
 symlink "$CONFIG_DIR/kiro/agents" "$HOME/.kiro/agents"
 symlink "$CONFIG_DIR/kiro/skills" "$HOME/.kiro/skills"

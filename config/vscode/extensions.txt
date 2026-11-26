@@ -25,6 +25,7 @@ golang.go
 gruntfuggly.todo-tree
 hverlin.mise-vscode
 llvm-vs-code-extensions.vscode-clangd
+kiro.kiro-for-vscode
 mechatroner.rainbow-csv
 mongodb.mongodb-vscode
 ms-azuretools.vscode-containers
