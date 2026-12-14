@@ -7,6 +7,8 @@
     "mkdir *",
     "env *",
     "grep *",
+    "git diff *",
+    "sed *",
     "ls *",
     "npx *",
     "head *",
@@ -21,7 +23,6 @@
     "LOG_LEVEL=NONE npx vitest run 2>&1 | tail -150",
     "node *",
     "yarn synth:dev *",
-    "sed *",
     "yarn biome *",
     "yarn lint *",
     "aws-vault exec *",
@@ -109,7 +110,7 @@
   "diffEditor.hideUnchangedRegions.contextLineCount": 20,
   "diffEditor.hideUnchangedRegions.minimumLineCount": 20, // Trait/Type Implementations
   "diffEditor.hideUnchangedRegions.enabled": false,
-  "kiroAgent.trust.defaultPattern": "partial",
+  "kiroAgent.trust.defaultPattern": "base",
   "git.openRepositoryInParentFolders": "never",
   "diffEditor.ignoreTrimWhitespace": true,
   "explorer.confirmPasteNative": false,
@@ -134,7 +135,7 @@
   "editor.overviewRulerBorder": false,
   "editor.scrollbar.vertical": "auto",
   "editor.scrollbar.horizontal": "hidden",
-  "mise.binPath": "/Users/fredperr/.local/bin/mise",
+  "mise.binPath": "/opt/homebrew/bin/mise",
   "editor.codeActions.triggerOnFocusChange": true,
   "kiroAgent.notifications.agent.success": true,
   "workbench.colorTheme": "Monokai",
@@ -145,5 +146,7 @@
   },
   "kiroAgent.memory": "useAndLearn",
   "security.promptForLocalFileProtocolHandling": false,
-  "hediet.vscode-drawio.resizeImages": null
+  "hediet.vscode-drawio.resizeImages": null,
+  "workbench.iconTheme": "vscode-icons",
+  "workbench.startupEditor": "terminal"
 }

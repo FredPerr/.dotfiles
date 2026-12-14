@@ -78,7 +78,7 @@
   "terminal.integrated.defaultProfile.osx": "zsh",
   "terminal.integrated.enableMultiLinePasteWarning": "never",
   "terminal.explorerKind": "external",
-  "terminal.external.osxExec": "alacritty",
+  "terminal.external.osxExec": "Ghostty.app",
   "terminal.integrated.copyOnSelection": false,
   "terminal.integrated.defaultLocation": "editor",
   "terminal.integrated.confirmOnKill": "never",

@@ -25,11 +25,12 @@ echo "=========================================="
 # 4. macOS Defaults
 "$SCRIPTS_DIR/04_macos_defaults.sh"
 
-# 5. Firefox
-"$SCRIPTS_DIR/05_firefox.sh"
 
 # 6. Editor Extensions (VS Code & Kiro)
 "$SCRIPTS_DIR/06_ide_extensions.sh"
+
+# 7. Kiro CLI
+"$SCRIPTS_DIR/07_kiro_cli.sh"
 
 echo "=========================================="
 echo " Setup Completed Successfully! "

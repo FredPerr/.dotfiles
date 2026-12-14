@@ -7,8 +7,5 @@ chmod +x install.sh && ./install.sh
 ```
 
 #### Other apps to install manually
-- Zoom
-- Notion
-- Notion Calendar
 - 1Password
 - Kiro

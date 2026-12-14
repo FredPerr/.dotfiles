@@ -3,24 +3,16 @@ rules:
     match:
       - go mod *
       - go run *
-      - rm -rf cmd
       - go build *
       - pdftotext *
       - sqlite3 *
-      - ./fin *
-      - pnpm payload:generate:importMap *
       - pnpm lint *
       - pnpm lint:fix *
       - pnpm build *
       - ls *
       - npm install
-      - npx tsc --noEmit scripts/generate-icons.ts
-      - npx tsc --noEmit --project tsconfig.json
-      - node --loader ts-node/esm scripts/generate-icons.ts
-      - head -20 assets/icons/aws-architecture-group-icons-04302026.json
       - typst *
       - echo *
-      - rm *
       - grep *
       - cargo *
       - cd *
@@ -39,6 +31,16 @@ rules:
       - pnpm tsc *
       - pnpm biome *
       - true *
+      - pgrep *
+      - sed *
+      - docker *
+      - sort *
+      - diff *
+      - python3 *
+      - uname *
+      - ssh -o BatchMode=yes -o ConnectTimeout=8 -T git@bitbucket.org
+      - stat *
+      - wc *
     effect: allow
   - capability: web_search
     effect: allow
@@ -50,3 +52,14 @@ rules:
       - blog.brianbeach.com
       - www.daytona.io
       - support.atlassian.com
+      - github.com
+      - apidocs.teamwork.com
+      - raw.githubusercontent.com
+      - www.teamwork.com
+      - mcp.so
+  - capability: mcp
+    effect: allow
+    match:
+      - github/get_file_contents
+      - atlassian/discover
+      - atlassian/executeRead

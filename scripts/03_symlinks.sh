@@ -17,25 +17,13 @@ symlink() {
     return
   fi
 
-  mkdir -p "$(dirname "$dest")"
-  ln -sf "$src" "$dest"
-  success "Linked $dest → $src"
-}
-
-# Copy instead of symlink, for files the target app must own and write to
-# (e.g. Kiro rewrites permissions.yaml when you approve commands).
-copy() {
-  local src="$1"
-  local dest="$2"
-
-  if [[ ! -e "$src" ]]; then
-    error "Source not found: $src — skipping."
+  if [[ -d "$dest" && ! -L "$dest" ]]; then
+    error "Destination is a real directory: $dest — skipping (move it away first)."
     return
   fi
-
   mkdir -p "$(dirname "$dest")"
-  cp "$src" "$dest"
-  success "Copied $dest ← $src"
+  ln -sfn "$src" "$dest"
+  success "Linked $dest → $src"
 }
 
 info "Creating symlinks..."
@@ -53,8 +41,8 @@ symlink "$CONFIG_DIR/ssh/config" "$HOME/.ssh/config"
 symlink "$CONFIG_DIR/git/.gitconfig" "$HOME/.gitconfig"
 symlink "$CONFIG_DIR/git/ignore" "$HOME/.config/git/ignore"
 
-# --- Alacritty ----------------------------------------------------------
-symlink "$CONFIG_DIR/alacritty/alacritty.toml" "$HOME/.config/alacritty/alacritty.toml"
+# --- Ghostty ------------------------------------------------------------
+symlink "$CONFIG_DIR/ghostty/config" "$HOME/.config/ghostty/config"
 
 # --- Aerospace ----------------------------------------------------------
 symlink "$CONFIG_DIR/aerospace/aerospace.toml" "$HOME/.config/aerospace/aerospace.toml"
@@ -75,7 +63,8 @@ symlink "$CONFIG_DIR/kiro/keybindings.json" "$KIRO_DEST_DIR/keybindings.json"
 symlink "$CONFIG_DIR/kiro/steering" "$HOME/.kiro/steering"
 symlink "$CONFIG_DIR/kiro/agents" "$HOME/.kiro/agents"
 symlink "$CONFIG_DIR/kiro/skills" "$HOME/.kiro/skills"
-copy "$CONFIG_DIR/kiro/permissions.yaml" "$HOME/.kiro/settings/permissions.yaml"
+symlink "$CONFIG_DIR/kiro/permissions.yaml" "$HOME/.kiro/settings/permissions.yaml"
+symlink "$CONFIG_DIR/kiro/settings/mcp.json" "$HOME/.kiro/settings/mcp.json"
 
 # --- Tmux ---------------------------------------------------------------
 symlink "$CONFIG_DIR/tmux" "$HOME/.config/tmux"

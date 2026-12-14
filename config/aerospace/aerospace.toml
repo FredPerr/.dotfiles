@@ -91,10 +91,6 @@ alt-shift-l = ['join-with right', 'mode main']
 if.app-id = 'com.google.Chrome'
 run = 'move-node-to-workspace 1'
 
-[[on-window-detected]]
-if.app-id = 'org.mozilla.firefox'
-run = 'move-node-to-workspace 1'
-
 # === Workspace 2: Coding ===
 [[on-window-detected]]
 if.app-id = 'com.microsoft.VSCode'
@@ -106,7 +102,7 @@ run = 'move-node-to-workspace 2'
 
 # === Workspace 3: Terminal ===
 [[on-window-detected]]
-if.app-id = 'org.alacritty'
+if.app-id = 'com.mitchellh.ghostty'
 run = 'move-node-to-workspace 3'
 
 # === Workspace 4: Messaging ===

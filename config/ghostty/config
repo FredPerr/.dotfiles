@@ -1,0 +1,10 @@
+font-family = "FiraCode Nerd Font"
+font-size = 14
+
+background-opacity = 0.90
+window-decoration = auto
+window-padding-x = 5
+window-padding-y = 5
+window-padding-balance = true
+
+command = /opt/homebrew/bin/tmux
