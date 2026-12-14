@@ -110,7 +110,7 @@
   "diffEditor.hideUnchangedRegions.contextLineCount": 20,
   "diffEditor.hideUnchangedRegions.minimumLineCount": 20, // Trait/Type Implementations
   "diffEditor.hideUnchangedRegions.enabled": false,
-  "kiroAgent.trust.defaultPattern": "base",
+  "kiroAgent.trust.defaultPattern": "partial",
   "git.openRepositoryInParentFolders": "never",
   "diffEditor.ignoreTrimWhitespace": true,
   "explorer.confirmPasteNative": false,
@@ -148,5 +148,7 @@
   "security.promptForLocalFileProtocolHandling": false,
   "hediet.vscode-drawio.resizeImages": null,
   "workbench.iconTheme": "vscode-icons",
-  "workbench.startupEditor": "terminal"
+  "workbench.startupEditor": "terminal",
+  "kiroAgent.agentIgnoreFiles": [
+  ]
 }

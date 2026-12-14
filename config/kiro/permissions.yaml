@@ -41,6 +41,37 @@ rules:
       - ssh -o BatchMode=yes -o ConnectTimeout=8 -T git@bitbucket.org
       - stat *
       - wc *
+      - git status *
+      - git worktree *
+      - for r in backend engine frontend
+      - for r in frontend backend
+      - for * in *
+      - git -C *
+      - git diff *
+      - git stash *
+      - git add *
+      - git commit *
+      - git fetch *
+      - git rebase *
+      - pnpm test
+      - pnpm lint:ts
+      - git reset *
+      - mkdir *
+      - pnpm lint:architecture
+      - cut *
+      - nohup *
+      - mise *
+      - pnpm install
+      - git show *
+      - git check-ignore *
+      - tmux send-keys *
+      - tmux capture-pane *
+      - tmux list-clients *
+      - osascript *
+      - command *
+      - tmux list-panes *
+      - tmux display *
+      - tmux select-layout *
     effect: allow
   - capability: web_search
     effect: allow
@@ -57,9 +88,34 @@ rules:
       - raw.githubusercontent.com
       - www.teamwork.com
       - mcp.so
+      - ghostty.org
+      - bitbucket.org
   - capability: mcp
     effect: allow
     match:
       - github/get_file_contents
       - atlassian/discover
       - atlassian/executeRead
+      - teamwork/twprojects-get_task
+      - teamwork/twprojects-list_comments
+      - atlassian/getAccessibleAtlassianResources
+      - teamwork/twprojects-list_workflow_stages
+      - teamwork/twprojects-move_task_to_workflow_stage
+      - teamwork/twprojects-list_timelogs
+      - teamwork/twprojects-get_user_me
+      - teamwork/twprojects-create_timelog
+      - playwright/browser_run_code_unsafe
+      - teamwork/twprojects-list_calendar_events
+  - capability: skill
+    effect: allow
+    match:
+      - work
+      - code-review
+  - capability: subagent
+    effect: allow
+    match:
+      - semantic_reviewer
+  - capability: fs_write
+    effect: allow
+    match:
+      - /Users/fredperr/.dotfiles/config/kiro/permissions.yaml
