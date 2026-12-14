@@ -3,6 +3,7 @@
 # Agent workflow directories
 .worktrees/
 .agents/
+worktrees/
 
 # macOS
 .DS_Store
