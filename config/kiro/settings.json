@@ -43,6 +43,7 @@
   "editor.minimap.autohide": "mouseover",
   "atlascode.bitbucket.pipelines.monitorEnabled": false,
   "explorer.confirmDragAndDrop": false,
+  "scm.defaultViewMode": "tree",
   "[jsonc]": {
     "editor.defaultFormatter": "vscode.json-language-features"
   },

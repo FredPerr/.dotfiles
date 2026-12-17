@@ -72,6 +72,98 @@ rules:
       - tmux list-panes *
       - tmux display *
       - tmux select-layout *
+      - gh pr *
+      - pnpm deploy:local
+      - tr *
+      - pnpm local:deploy
+      - pnpm local:sync-env
+      - pnpm local:seed
+      - pnpm local:seed-identity
+      - git pull *
+      - pnpm install *
+      - uniq *
+      - mv *
+      - npm run *
+      - kiro *
+      - git mv *
+      - readlink *
+      - git push *
+      - printf *
+      - gh stack *
+      - awk *
+      - git branch *
+      - git checkout *
+      - git restore *
+      - gh extension *
+      - gh api *
+      - git rm *
+      - pnpm synth:local
+      - ps aux
+      - od -c
+      - ps *
+      - xargs *
+      - tee *
+      - gh --version
+      - zsh *
+      - git cherry-pick *
+      - setopt nonomatch
+      - perl *
+      - nc *
+      - gh run *
+      - exit *
+      - continue *
+      - A=*
+      - B=*
+      - C=*
+      - D=*
+      - E=*
+      - F=*
+      - G=*
+      - H=*
+      - I=*
+      - J=*
+      - K=*
+      - L=*
+      - M=*
+      - N=*
+      - O=*
+      - P=*
+      - Q=*
+      - R=*
+      - S=*
+      - T=*
+      - U=*
+      - V=*
+      - W=*
+      - X=*
+      - Y=*
+      - Z=*
+      - a=*
+      - b=*
+      - c=*
+      - d=*
+      - e=*
+      - f=*
+      - g=*
+      - h=*
+      - i=*
+      - j=*
+      - k=*
+      - l=*
+      - m=*
+      - n=*
+      - o=*
+      - p=*
+      - q=*
+      - r=*
+      - s=*
+      - t=*
+      - u=*
+      - v=*
+      - w=*
+      - x=*
+      - y=*
+      - z=*
     effect: allow
   - capability: web_search
     effect: allow
@@ -106,11 +198,20 @@ rules:
       - teamwork/twprojects-create_timelog
       - playwright/browser_run_code_unsafe
       - teamwork/twprojects-list_calendar_events
+      - teamwork/twprojects-create_tasks
+      - teamwork/twprojects-update_task
+      - playwright/browser_navigate
+      - playwright/browser_snapshot
+      - teamwork/twprojects-list_tasks
+      - teamwork/twprojects-update_timelog
+      - teamwork/twprojects-create_comment
   - capability: skill
     effect: allow
     match:
       - work
       - code-review
+      - grilling
+      - writing-for-agents
   - capability: subagent
     effect: allow
     match:
@@ -119,3 +220,8 @@ rules:
     effect: allow
     match:
       - /Users/fredperr/.dotfiles/config/kiro/permissions.yaml
+  - capability: fs_read
+    effect: allow
+    match:
+      - /Users/fredperr/Projects/loadup/backend/worktrees/**
+      - /Users/fredperr/Projects/loadup/backend
