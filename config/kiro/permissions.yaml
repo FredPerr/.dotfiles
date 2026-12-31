@@ -38,7 +38,6 @@ rules:
       - diff *
       - python3 *
       - uname *
-      - ssh -o BatchMode=yes -o ConnectTimeout=8 -T git@bitbucket.org
       - stat *
       - wc *
       - git status *
@@ -164,6 +163,46 @@ rules:
       - x=*
       - y=*
       - z=*
+      - aws-vault *
+      - git apply *
+      - env
+      - ln *
+      - pkill *
+      - rm *
+      - seq *
+      - chmod *
+      - jq *
+      - node *
+      - cp *
+      - swift *
+      - time *
+      - break *
+      - pnpm *
+      - touch *
+      - cmake *
+      - rustup *
+      - comm *
+      - script *
+      - cmp *
+      - rmdir *
+      - file *
+      - ruby *
+      - git ls-remote *
+      - rg *
+      - rsync *
+      - du *
+      - column *
+      - jobs *
+      - print *
+      - join *
+      - unset *
+      - paste *
+      - fold *
+      - set *
+      - git cat-file *
+      - git update-ref *
+      - read *
+      - git grep *
     effect: allow
   - capability: web_search
     effect: allow
@@ -182,6 +221,7 @@ rules:
       - mcp.so
       - ghostty.org
       - bitbucket.org
+      - www.ecfr.gov
   - capability: mcp
     effect: allow
     match:
@@ -205,6 +245,29 @@ rules:
       - teamwork/twprojects-list_tasks
       - teamwork/twprojects-update_timelog
       - teamwork/twprojects-create_comment
+      - teamwork/twprojects-search
+      - playwright/browser_take_screenshot
+      - playwright/browser_fill_form
+      - playwright/browser_click
+      - playwright/browser_select_option
+      - playwright/browser_press_key
+      - playwright/browser_wait_for
+      - notion/notion-fetch
+      - notion/notion-query-data-sources
+      - notion/notion-create-pages
+      - notion/notion-update-page
+      - teamwork/twprojects-create_task
+      - atlassian/executeWrite
+      - aws-documentation/search_documentation
+      - aws-documentation/read_sections
+      - notion/notion-search
+      - notion/notion-get-file-content
+      - teamwork/twprojects-list_tasklists
+      - teamwork/twprojects-list_tags
+      - teamwork/twprojects-create_tag
+      - teamwork/twprojects-get_user
+      - teamwork/twprojects-update_tasks
+      - notion/notion-get-context
   - capability: skill
     effect: allow
     match:
@@ -212,6 +275,9 @@ rules:
       - code-review
       - grilling
       - writing-for-agents
+      - aws-access
+      - test-playwright
+      - wait-what
   - capability: subagent
     effect: allow
     match:
@@ -220,8 +286,11 @@ rules:
     effect: allow
     match:
       - /Users/fredperr/.dotfiles/config/kiro/permissions.yaml
+      - "**"
   - capability: fs_read
     effect: allow
     match:
       - /Users/fredperr/Projects/loadup/backend/worktrees/**
       - /Users/fredperr/Projects/loadup/backend
+      - /Users/fredperr/.dotfiles/config/kiro/skills/work/references/**
+      - "**"

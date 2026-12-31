@@ -5,6 +5,7 @@ export EDITOR='nvim'
 typeset -U path
 path=(
   /opt/homebrew/opt/libpq/bin
+  /opt/homebrew/opt/rustup/bin
   /Library/TeX/texbin
   $path
 )

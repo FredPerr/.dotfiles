@@ -28,6 +28,10 @@ description: Git workflow for a project tied to Teamwork tickets: worktrees, ato
 
   With several questions, put each in its own paragraph, numbered (`🟣 Q1 - <title>: ...`). Keep the rest of the message free of questions.
 
+## Language
+
+Write everything you put in Teamwork, git or a PR in English, also when the ticket or the chat is in French: task titles and descriptions, comments, commit messages, PR titles and bodies, and the review replies you propose.
+
 ## Establish a ticket
 
 Run this when the user wants to establish, scope or split a ticket before any code. It ends with subtasks that are small enough to ship as their own PRs, each with its business rules and edge cases.
@@ -35,18 +39,18 @@ Run this when the user wants to establish, scope or split a ticket before any co
 1. **Read the ticket and the code it touches.** Read the Teamwork task (description, estimate, subtasks) and the code it concerns. Done when you can name what exists today.
 2. **Grill the user on the open questions** (ownership, permissions, data migration, API shape, scope, cutover), following the `grilling` skill: numbered questions with a recommended answer, worded so "yes" accepts it. Look up facts in the code yourself, and ask only decisions.
 3. **Split first, without edge cases.** Propose a list of small subtasks, each shippable on its own, with the dependencies between them. Describe each rule at a high level only. Done when the user confirms the split.
-4. **Create the subtasks** under the ticket (`twprojects-create_tasks` with `parent_task_id`, same tasklist and assignee as the parent, `notify` false), written in the ticket's language. Each description uses these sections:
+4. **Create the subtasks** under the ticket (`twprojects-create_tasks` with `parent_task_id`, same tasklist and assignee as the parent, `notify` false). Each description uses these sections:
 
    ```md
-   ### Contexte
+   ### Context
 
-   ### Spécifications
+   ### Specifications
 
-   ### Criteres acceptation
+   ### Acceptance criteria
    ```
 
-   Contexte says why the task exists and what it depends on. Spécifications lists the business rules. Criteres acceptation lists checks a reviewer can run. Where edge cases are not yet specified, write "Cas limites: à spécifier avant l'implémentation" and "Cas limites: à compléter".
-5. **Specify each subtask, one at a time, in grilling rounds.** Read the code the subtask touches first, so every question rests on facts. Ask the frontier of the design tree as numbered questions with a recommended answer. When a finding contradicts the ticket (for example a seeded role that must change), say so in the question. Once the tree is settled, update the subtask's Spécifications and Criteres acceptation, and update the sibling subtasks the answers affect. Done when no "à spécifier" or "à compléter" line is left in it.
+   Context says why the task exists and what it depends on. Specifications lists the business rules. Acceptance criteria lists checks a reviewer can run. Where edge cases are not yet specified, write "Edge cases: to be specified before implementation" and "Edge cases: to be completed".
+5. **Specify each subtask, one at a time, in grilling rounds.** Read the code the subtask touches first, so every question rests on facts. Ask the frontier of the design tree as numbered questions with a recommended answer. When a finding contradicts the ticket (for example a seeded role that must change), say so in the question. Once the tree is settled, update the subtask's Specifications and Acceptance criteria, and update the sibling subtasks the answers affect. Done when no "to be specified" or "to be completed" line is left in it.
 
 Each subtask then follows "Start work" with its own worktree.
 
