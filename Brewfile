@@ -11,6 +11,7 @@ brew "node"
 brew "pnpm"
 brew "go"
 brew "rustup"
+brew "cargo-shear"
 brew "ripgrep"
 brew "fd"
 brew "fzf"
@@ -28,6 +29,9 @@ brew "mise"
 brew "cmake"
 brew "biome"
 brew "uv"
+
+# Go Packages (go install)
+go "github.com/isaacphi/mcp-language-server"
 
 # macOS Desktop Applications (Casks)
 cask "visual-studio-code"

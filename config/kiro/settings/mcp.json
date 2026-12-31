@@ -52,6 +52,10 @@
         "-y",
         "chrome-devtools-mcp@latest"
       ]
+    },
+    "rust-lsp": {
+      "command": "/Users/fredperr/go/bin/mcp-language-server",
+      "args": ["--workspace", "/Users/fredperr/Projects/loadup/engine/packing", "--lsp", "rust-analyzer"]
     }
   }
 }

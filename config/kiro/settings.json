@@ -1,155 +1,149 @@
 {
-  "kiroAgent.configureMCP": "Disabled",
-  "security.workspace.trust.untrustedFiles": "open",
-  "atlascode.rovodev.showEntitlementNotifications": false,
-  "vsicons.dontShowNewVersionMessage": true,
-  "kiroAgent.trustedCommands": [
-    "mkdir *",
-    "env *",
-    "grep *",
-    "git diff *",
-    "sed *",
-    "ls *",
-    "npx *",
-    "head *",
-    "cat *",
-    "pnpm *",
-    "git log *",
-    "node_modules/.bin/biome *",
-    "git diff *",
-    "git show *",
-    "yarn test *",
-    "yarn test:nowatch *",
-    "LOG_LEVEL=NONE npx vitest run 2>&1 | tail -150",
-    "node *",
-    "yarn synth:dev *",
-    "yarn biome *",
-    "yarn lint *",
-    "aws-vault exec *",
-    "git status",
-    "cd *",
-    "git branch --show-current"
-  ],
-  "editor.gotoLocation.multipleReferences": "goto",
-  "kiroAgent.modelSelection": "auto",
-  "kiroAgent.enableTabAutocomplete": false,
-  "editor.gotoLocation.alternativeReferenceCommand": "editor.action.goToReferences",
-  "typescript.referencesCodeLens.enabled": true,
-  "references.preferredLocation": "view",
-  "files.autoSave": "afterDelay",
-  "vim.useSystemClipboard": true,
-  "git.autofetch": true,
-  "git.confirmSync": false,
-  "editor.minimap.autohide": "mouseover",
-  "atlascode.bitbucket.pipelines.monitorEnabled": false,
-  "explorer.confirmDragAndDrop": false,
-  "scm.defaultViewMode": "tree",
-  "[jsonc]": {
-    "editor.defaultFormatter": "vscode.json-language-features"
-  },
-  "kiroAgent.trustedTools": [
-    "web_fetch",
-    "remote_web_search"
-  ],
-  "biome.enabled": true,
-  "editor.codeActionsOnSave": {
-    // "source.organizeImports.biome": "explicit",
-    // "source.fixAll.biome": "explicit",
-    // "quickfix.biome": "explicit"
-  },
-  "go.toolsManagement.autoUpdate": true,
-  "diffEditor.renderSideBySide": false,
-  "kiroAgent.trust.defaultScope": "user",
-  "typescript.updateImportsOnFileMove.enabled": "always",
-  "workbench.panel.showLabels": false,
-  "[typescript]": {
-    "editor.defaultFormatter": "biomejs.biome"
-  },
-  "[json]": {
-    "editor.defaultFormatter": "vscode.json-language-features"
-  },
-  "atlascode.jira.lastCreatePreSelectedValues": {
-    "siteId": "8e5cbef7-62ce-434f-a380-dc3b3e2f21f7",
-    "projectKey": "AVSG",
-    "issueTypeId": ""
-  },
-  "atlascode.jira.explorer.monitorEnabled": false,
-  "atlascode.jira.explorer.enabled": false,
-  "atlascode.jira.hover.enabled": false,
-  "atlascode.jira.todoIssues.enabled": false,
-  "yaml.disableSchemaDetection": [
-    "**/.github/workflows/*.yml",
-    "**/.github/workflows/*.yaml",
-    "**/.gitea/workflows/*.yml",
-    "**/.gitea/workflows/*.yaml",
-    "**/.forgejo/workflows/*.yml",
-    "**/.forgejo/workflows/*.yaml"
-  ],
-  "javascript.updateImportsOnFileMove.enabled": "always",
-  "[typescriptreact]": {
-    "editor.defaultFormatter": "biomejs.biome"
-  },
-  "git.enableSmartCommit": true,
-  "git.ignoredRepositories": [
-    "./worktrees"
-  ],
-  "githubPullRequests.terminalLinksHandler": "github",
-  "atlascode.bitbucket.explorer.nestFilesEnabled": false,
-  "workbench.tree.indent": 12,
-  "rust-analyzer.testExplorer": true,
-  "rust-analyzer.diagnostics.styleLints.enable": true,
-  // Ensure CodeLens is enabled globally in VS Code
-  "editor.codeLens": true,
-  // Enable master lens switch in rust-analyzer
-  "rust-analyzer.lens.enable": true,
-  // Enable reference lenses for specific Rust items
-  "rust-analyzer.lens.references.adt.enable": true, // Structs, Enums, Unions
-  "rust-analyzer.lens.references.enumVariant.enable": true, // Enum variants
-  "rust-analyzer.lens.references.method.enable": true, // Methods & Functions
-  "rust-analyzer.lens.references.trait.enable": true, // Traits
-  "rust-analyzer.lens.implementations.enable": true,
-  "diffEditor.hideUnchangedRegions.contextLineCount": 20,
-  "diffEditor.hideUnchangedRegions.minimumLineCount": 20, // Trait/Type Implementations
-  "diffEditor.hideUnchangedRegions.enabled": false,
-  "kiroAgent.trust.defaultPattern": "partial",
-  "git.openRepositoryInParentFolders": "never",
-  "diffEditor.ignoreTrimWhitespace": true,
-  "explorer.confirmPasteNative": false,
-  "githubPullRequests.pullBranch": "never",
-  "json.schemaDownload.trustedDomains": {
-    "https://schemastore.azurewebsites.net/": true,
-    "https://raw.githubusercontent.com/": true,
-    "https://www.schemastore.org/": true,
-    "https://json.schemastore.org/": true,
-    "https://json-schema.org/": true,
-    "https://biomejs.dev": true,
-    "https://schema.tauri.app/config/2": true
-  },
-  "atlascode.jira.enabled": false,
-  "workbench.activityBar.location": "top",
-  "window.commandCenter": false,
-  "explorer.confirmDelete": false,
-  "window.zoomLevel": 0.8,
-  "workbench.colorCustomizations": {
-    "editorOverviewRuler.border": false
-  },
-  "editor.overviewRulerBorder": false,
-  "editor.scrollbar.vertical": "auto",
-  "editor.scrollbar.horizontal": "hidden",
-  "mise.binPath": "/opt/homebrew/bin/mise",
-  "editor.codeActions.triggerOnFocusChange": true,
-  "kiroAgent.notifications.agent.success": true,
-  "workbench.colorTheme": "Monokai",
-  "docker.extension.enableComposeLanguageServer": false,
-  "kiroAgent.workflows.enabled": false,
-  "workbench.editorAssociations": {
-    "*.md": "vscode.markdown.preview.editor"
-  },
-  "kiroAgent.memory": "useAndLearn",
-  "security.promptForLocalFileProtocolHandling": false,
-  "hediet.vscode-drawio.resizeImages": null,
-  "workbench.iconTheme": "vscode-icons",
-  "workbench.startupEditor": "terminal",
-  "kiroAgent.agentIgnoreFiles": [
-  ]
+	"kiroAgent.configureMCP": "Disabled",
+	"security.workspace.trust.untrustedFiles": "open",
+	"atlascode.rovodev.showEntitlementNotifications": false,
+	"vsicons.dontShowNewVersionMessage": true,
+	"kiroAgent.trustedCommands": [
+		"mkdir *",
+		"env *",
+		"grep *",
+		"git diff *",
+		"sed *",
+		"ls *",
+		"npx *",
+		"head *",
+		"cat *",
+		"pnpm *",
+		"git log *",
+		"node_modules/.bin/biome *",
+		"git diff *",
+		"git show *",
+		"yarn test *",
+		"yarn test:nowatch *",
+		"LOG_LEVEL=NONE npx vitest run 2>&1 | tail -150",
+		"node *",
+		"yarn synth:dev *",
+		"yarn biome *",
+		"yarn lint *",
+		"aws-vault exec *",
+		"git status",
+		"cd *",
+		"git branch --show-current"
+	],
+	"editor.gotoLocation.multipleReferences": "goto",
+	"kiroAgent.modelSelection": "auto",
+	"kiroAgent.enableTabAutocomplete": false,
+	"editor.gotoLocation.alternativeReferenceCommand": "editor.action.goToReferences",
+	"typescript.referencesCodeLens.enabled": true,
+	"references.preferredLocation": "view",
+	"files.autoSave": "afterDelay",
+	"vim.useSystemClipboard": true,
+	"git.autofetch": true,
+	"git.confirmSync": false,
+	"editor.minimap.autohide": "mouseover",
+	"atlascode.bitbucket.pipelines.monitorEnabled": false,
+	"explorer.confirmDragAndDrop": false,
+	"scm.defaultViewMode": "tree",
+	"[jsonc]": {
+		"editor.defaultFormatter": "vscode.json-language-features"
+	},
+	"kiroAgent.trustedTools": ["web_fetch", "remote_web_search"],
+	"biome.enabled": true,
+	"editor.codeActionsOnSave": {
+		// "source.organizeImports.biome": "explicit",
+		// "source.fixAll.biome": "explicit",
+		// "quickfix.biome": "explicit"
+	},
+	"go.toolsManagement.autoUpdate": true,
+	"diffEditor.renderSideBySide": false,
+	"kiroAgent.trust.defaultScope": "user",
+	"typescript.updateImportsOnFileMove.enabled": "always",
+	"workbench.panel.showLabels": false,
+	"[typescript]": {
+		"editor.defaultFormatter": "biomejs.biome"
+	},
+	"[json]": {
+		"editor.defaultFormatter": "vscode.json-language-features"
+	},
+	"atlascode.jira.lastCreatePreSelectedValues": {
+		"siteId": "8e5cbef7-62ce-434f-a380-dc3b3e2f21f7",
+		"projectKey": "AVSG",
+		"issueTypeId": ""
+	},
+	"atlascode.jira.explorer.monitorEnabled": false,
+	"atlascode.jira.explorer.enabled": false,
+	"atlascode.jira.hover.enabled": false,
+	"atlascode.jira.todoIssues.enabled": false,
+	"yaml.disableSchemaDetection": [
+		"**/.github/workflows/*.yml",
+		"**/.github/workflows/*.yaml",
+		"**/.gitea/workflows/*.yml",
+		"**/.gitea/workflows/*.yaml",
+		"**/.forgejo/workflows/*.yml",
+		"**/.forgejo/workflows/*.yaml"
+	],
+	"javascript.updateImportsOnFileMove.enabled": "always",
+	"[typescriptreact]": {
+		"editor.defaultFormatter": "biomejs.biome"
+	},
+	"git.enableSmartCommit": true,
+	"git.ignoredRepositories": ["./worktrees"],
+	"githubPullRequests.terminalLinksHandler": "github",
+	"atlascode.bitbucket.explorer.nestFilesEnabled": false,
+	"workbench.tree.indent": 12,
+	"rust-analyzer.testExplorer": true,
+	"rust-analyzer.diagnostics.styleLints.enable": true,
+	// Ensure CodeLens is enabled globally in VS Code
+	"editor.codeLens": true,
+	// Enable master lens switch in rust-analyzer
+	"rust-analyzer.lens.enable": true,
+	// Enable reference lenses for specific Rust items
+	"rust-analyzer.lens.references.adt.enable": true, // Structs, Enums, Unions
+	"rust-analyzer.lens.references.enumVariant.enable": true, // Enum variants
+	"rust-analyzer.lens.references.method.enable": true, // Methods & Functions
+	"rust-analyzer.lens.references.trait.enable": true, // Traits
+	"rust-analyzer.lens.implementations.enable": true,
+	"diffEditor.hideUnchangedRegions.contextLineCount": 20,
+	"diffEditor.hideUnchangedRegions.minimumLineCount": 20, // Trait/Type Implementations
+	"diffEditor.hideUnchangedRegions.enabled": false,
+	"kiroAgent.trust.defaultPattern": "full",
+	"git.openRepositoryInParentFolders": "never",
+	"diffEditor.ignoreTrimWhitespace": true,
+	"explorer.confirmPasteNative": false,
+	"githubPullRequests.pullBranch": "never",
+	"json.schemaDownload.trustedDomains": {
+		"https://schemastore.azurewebsites.net/": true,
+		"https://raw.githubusercontent.com/": true,
+		"https://www.schemastore.org/": true,
+		"https://json.schemastore.org/": true,
+		"https://json-schema.org/": true,
+		"https://biomejs.dev": true,
+		"https://schema.tauri.app/config/2": true
+	},
+	"atlascode.jira.enabled": false,
+	"workbench.activityBar.location": "top",
+	"window.commandCenter": false,
+	"explorer.confirmDelete": false,
+	"window.zoomLevel": 0.8,
+	"workbench.colorCustomizations": {
+		"editorOverviewRuler.border": false
+	},
+	"editor.overviewRulerBorder": false,
+	"editor.scrollbar.vertical": "auto",
+	"editor.scrollbar.horizontal": "hidden",
+	"mise.binPath": "/opt/homebrew/bin/mise",
+	"editor.codeActions.triggerOnFocusChange": true,
+	"kiroAgent.notifications.agent.success": true,
+	"workbench.colorTheme": "Monokai",
+	"docker.extension.enableComposeLanguageServer": false,
+	"kiroAgent.workflows.enabled": false,
+	"workbench.editorAssociations": {
+		"*.md": "vscode.markdown.preview.editor"
+	},
+	"kiroAgent.memory": "useAndLearn",
+	"security.promptForLocalFileProtocolHandling": false,
+	"hediet.vscode-drawio.resizeImages": null,
+	"workbench.iconTheme": "vscode-icons",
+	"workbench.startupEditor": "terminal",
+	"kiroAgent.agentIgnoreFiles": []
 }

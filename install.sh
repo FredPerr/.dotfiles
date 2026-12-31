@@ -25,6 +25,8 @@ echo "=========================================="
 # 4. macOS Defaults
 "$SCRIPTS_DIR/04_macos_defaults.sh"
 
+# 5. Rust toolchain & cargo tools
+"$SCRIPTS_DIR/05_rust.sh"
 
 # 6. Editor Extensions (VS Code & Kiro)
 "$SCRIPTS_DIR/06_ide_extensions.sh"

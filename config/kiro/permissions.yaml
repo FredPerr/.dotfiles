@@ -203,6 +203,18 @@ rules:
       - git update-ref *
       - read *
       - git grep *
+      - rustc *
+      - rust-analyzer *
+      - nm *
+      - df *
+      - go *
+      - /Users/fredperr/.kiro/skills/work/scripts/ticket-status.sh *
+      - brew --version
+      - brew bundle --help
+      - sysctl *
+      - git archive *
+      - tar *
+      - brew --repository
     effect: allow
   - capability: web_search
     effect: allow
@@ -268,6 +280,9 @@ rules:
       - teamwork/twprojects-get_user
       - teamwork/twprojects-update_tasks
       - notion/notion-get-context
+      - notion/notion-list-page-backlinks
+      - notion/notion-delete-pages
+      - rust-lsp/references
   - capability: skill
     effect: allow
     match:
@@ -285,12 +300,8 @@ rules:
   - capability: fs_write
     effect: allow
     match:
-      - /Users/fredperr/.dotfiles/config/kiro/permissions.yaml
       - "**"
   - capability: fs_read
     effect: allow
     match:
-      - /Users/fredperr/Projects/loadup/backend/worktrees/**
-      - /Users/fredperr/Projects/loadup/backend
-      - /Users/fredperr/.dotfiles/config/kiro/skills/work/references/**
       - "**"
